@@ -13,4 +13,9 @@ export default defineConfig({
     }),
     yextSSG(),
   ],
+  optimizeDeps: {
+    esbuildOptions: {
+      target: "es2022",
+    },
+  },
 });

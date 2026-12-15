@@ -1,7 +1,8 @@
 # Pages Section Library Starter
 
-This branch supports a Section Library with at lease one Entity layout, one Directory
-layout, and one Locator layout.
+This blank starter is ready for a Section Library. Before validation and deployment,
+add library metadata and at least one Entity layout, one Directory layout, and one
+Locator layout.
 
 ## Development commands
 
@@ -9,6 +10,8 @@ layout, and one Locator layout.
 - `npm run build`: Generates the same files that will be built in-platform. Outputs to `dist`.
 - `npm run i18n:prepare`: Extracts keys and reports missing platform translations. See Internationalization below.
 - `npm run i18n:finalize`: Validates and propagates completed translations, then lints them. See Internationalization below.
+- `npm run lint` / `npm run lint:fix`: Check or fix lint issues.
+- `npm run typecheck`: Check TypeScript types.
 - `npm run validate`: Verifies the section library repo structure is valid. Must pass for upload to succeed.
 - `npm run deploy`: Uploads the latest commit to the platform.
 - `npm run add-directory-locator`: Adds the necessary files for a directory and locator to the repo.
